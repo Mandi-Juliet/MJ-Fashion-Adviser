@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>StyleAI Outfit Builder</title>
+
+  <!-- PWA SUPPORT -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#111111">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <h1>👕 StyleAI Outfit Builder</h1>
+
+    <div class="input-box">
+      <input type="file" id="imageInput">
+      <input type="text" id="itemInput" placeholder="e.g. black shirt">
+      <button onclick="addItem()">Add Item</button>
+    </div>
+
+    <button onclick="generateOutfit()">Generate Outfit</button>
+
+    <div id="weather"></div>
+
+    <h2>Your Closet</h2>
+    <ul id="closet"></ul>
+
+    <div id="outfit"></div>
+
+    <h2>❤️ Saved Outfits</h2>
+    <div id="savedOutfits"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
